@@ -43,7 +43,7 @@ endfunction()
 if(CMAKE_INSTALL_PREFIX_INITIALIZED_TO_DEFAULT AND
         NOT QT_BUILD_INTERNALS_NO_FORCE_SET_INSTALL_PREFIX
         AND NOT QT_SUPERBUILD)
-    set(qtbi_orig_prefix "C:/A_VisIt/Develop/visit-deps/windowsbuild/MSVC2022/qt/6.4.2")
+    set(qtbi_orig_prefix "C:/A_VisIt/visit-deps/windowsbuild/MSVC2022/qt/6.4.2")
     set(qtbi_orig_staging_prefix "")
     qt_internal_new_prefix(qtbi_new_prefix
         "${QT_BUILD_INTERNALS_RELOCATABLE_INSTALL_PREFIX}"
@@ -75,7 +75,7 @@ endif()
 set(QT_WILL_INSTALL ON CACHE BOOL
     "Boolean indicating if doing a Qt prefix build (vs non-prefix build)." FORCE)
 
-set(QT_SOURCE_TREE "C:/A_VisIt/TPBuilds/BuildVTK/QT/src/QT" CACHE PATH
+set(QT_SOURCE_TREE "C:/A_VisIt/Buildqt/QT/src/QT" CACHE PATH
 "A path to the source tree of the previously configured QtBase project." FORCE)
 
 # Propagate decision of building tests and examples to other repositories.
@@ -172,7 +172,7 @@ set(CMAKE_INSTALL_RPATH "" CACHE STRING "")
 if(NOT QT_SKIP_BUILD_INTERNALS_PKG_CONFIG_FEATURE)
     set(FEATURE_pkg_config "OFF" CACHE STRING "Using pkg-config" FORCE)
 endif()
-set(OPENSSL_ROOT_DIR "C:/A_VisIt/Develop/visit-deps/windowsbuild/MSVC2022/openssl/3.5.5" CACHE STRING "")
+set(OPENSSL_ROOT_DIR "C:/A_VisIt/visit-deps/windowsbuild/MSVC2022/openssl/3.5.5" CACHE STRING "")
 
 set(INSTALL_BINDIR "bin" CACHE STRING "Executables [PREFIX/bin]" FORCE)
 set(INSTALL_INCLUDEDIR "include" CACHE STRING "Header files [PREFIX/include]" FORCE)
